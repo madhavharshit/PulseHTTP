@@ -1,0 +1,19 @@
+# build directories
+/build/
+cmake-build-*/
+
+# object files
+*.o
+*.obj
+*.out
+*.a
+*.dylib
+*.so
+
+# MacOS system files
+.DS_Store
+
+# tooling and editing info
+compile_commands.json
+.vscode/
+.idea/
