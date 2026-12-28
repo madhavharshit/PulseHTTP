@@ -12,6 +12,3 @@ cmake --build build
 ./build/pulsehttp
 ```
 
-## Status
-
-Currently in **Phase 0** — Environment Setup & Project Initialization.
